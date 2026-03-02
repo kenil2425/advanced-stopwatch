@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advanced Stopwatch</title>
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<div class="container" id="stopwatch">
+
+  <h1 class="title">Stopwatch</h1>
+
+  <div class="circle-wrapper">
+  <svg class="progress-ring" width="300" height="300">
+    <circle
+      class="bg-circle"
+      cx="150"
+      cy="150"
+      r="130"
+    />
+    <circle
+      class="progress-circle"
+      cx="150"
+      cy="150"
+      r="130"
+      id="progressCircle"
+    />
+  </svg>
+
+  <h1 id="display" class="time">00 : 00 : 00 : 00</h1>
+</div>
+
+  <div class="buttons">
+    <button class="start" onclick="startStopwatch()">Start</button>
+    <button class="stop" onclick="stopStopwatch()">Stop</button>
+    <button class="reset" onclick="resetStopwatch()">Reset</button>
+  </div>
+
+</div>
+<script src="script.js"></script>
+
+</body>
+
+</html>
